@@ -10,9 +10,9 @@ button:hover,select:hover{border-color:var(--ac)}
 button:focus-visible,select:focus-visible{outline:2px solid var(--ac);outline-offset:2px}
 main{max-width:960px;margin:0 auto;padding:16px 20px}
 #status{color:var(--mut);font-size:.9rem;margin:0 0 12px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:16px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px;margin-bottom:16px}
 .card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px}
-.card .l{color:var(--mut);font-size:.8rem}.card .v{font-size:clamp(1.05rem,2.4vw,1.5rem);font-weight:700;overflow-wrap:anywhere}.card .d{font-size:.8rem;color:var(--mut)}
+.card .l{color:var(--mut);font-size:.8rem}.card .v{font-size:clamp(1rem,1.9vw,1.3rem);font-weight:700;white-space:nowrap;font-variant-numeric:tabular-nums}.card .d{font-size:.8rem;color:var(--mut)}
 .panel{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px;margin-bottom:16px}
 .panel-head{display:flex;justify-content:space-between;align-items:center}
 .seg button{padding:4px 10px;border-radius:0}.seg button:first-child{border-radius:8px 0 0 8px}.seg button:last-child{border-radius:0 8px 8px 0}
